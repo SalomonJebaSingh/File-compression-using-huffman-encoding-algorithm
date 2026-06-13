@@ -1,0 +1,1 @@
+Hello Salomon! This is a test file for Huffman compression.
